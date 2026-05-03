@@ -1,4 +1,4 @@
-# PCT (Point Cloud Transformer) for ModelNet40 Classification
+# PCT (Point Cloud Transformer) in Jittor for ModelNet40 Classification
 
 ## 项目简介
 
